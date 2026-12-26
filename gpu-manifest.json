@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "githubRepo": "peroomega7-wq/drumforge-gpu-packs",
+  "manifestUrl": "https://raw.githubusercontent.com/peroomega7-wq/drumforge-gpu-packs/main/gpu-manifest.json",
+  "notes": "GPU acceleration overlays for DrumForge Windows x64 (Python 3.12). Host drumforge-gpu-{xpu|cuda}-win64.zip on GitHub Releases for instant zip extraction, or DrumForge falls back to the pinned PyTorch wheel index automatically.",
+  "packs": {
+    "xpu": {
+      "id": "xpu",
+      "label": "Intel Arc / Core Ultra GPU (PyTorch XPU)",
+      "vendor": "intel",
+      "releaseAssetUrl": "https://github.com/peroomega7-wq/drumforge-gpu-packs/releases/latest/download/drumforge-gpu-xpu-win64.zip",
+      "pipIndexUrl": "https://download.pytorch.org/whl/xpu",
+      "packages": ["torch", "torchaudio"],
+      "approxSizeMb": 1450
+    },
+    "cuda": {
+      "id": "cuda",
+      "label": "NVIDIA GeForce / RTX GPU (PyTorch CUDA 12.4)",
+      "vendor": "nvidia",
+      "releaseAssetUrl": "https://github.com/peroomega7-wq/drumforge-gpu-packs/releases/latest/download/drumforge-gpu-cuda-win64.zip",
+      "pipIndexUrl": "https://download.pytorch.org/whl/cu124",
+      "packages": ["torch", "torchaudio"],
+      "approxSizeMb": 2350
+    }
+  }
+}
